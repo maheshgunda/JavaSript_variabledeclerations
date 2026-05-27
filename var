@@ -1,0 +1,16 @@
+var mydata ="mahesh"  // declearing the value
+console.log(mydata)
+
+mydata="suresh"  // Reassigning the value
+console.log(mydata) 
+
+var mydata="KPHB"   // Re-decleartion the value
+console.log(mydata)
+
+{
+    console.log(mydata) // executing inside the block
+    var mydata="inside the block" // declearing the value inside the block
+    console.log(mydata) // decelaring and accessing inside the block
+}
+
+console.log(mydata) //decelaring inside block and accessing outside the block

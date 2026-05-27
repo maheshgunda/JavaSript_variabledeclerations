@@ -1,0 +1,16 @@
+let mydata="mahesh"  // declearing the value
+console.log(mydata)
+
+mydata="suresh"  // re-assigning the value
+console.log(mydata)
+
+// let mydata="vsm"   // syntax error:  Identifier 'mydata' has already been declared
+// console.log(mydata)
+
+{
+    console.log(mydata) // accessing inside the block
+  let  k="declearing inside the block" // declearing inside the block
+    console.log(k)
+}
+
+console.log(k) // k is not defined

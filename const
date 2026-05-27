@@ -1,0 +1,16 @@
+const mydata="constant"   // declearing the value
+console.log(mydata)
+
+/* mydata="constant 1" // re-assogning the value - syntax error- Assignment to constant variable.
+console.log(mydata) */
+
+/* const mydata="hyderabad" // Identifier 'mydata' has already been declared
+console.log(mydata) */
+
+{
+    console.log(mydata)
+    const mycolor="blue"   // declearing the value inside the block
+    console.log(mycolor)
+}
+
+console.log(mycolor) // ReferenceError: mycolor is not defined
